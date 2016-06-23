@@ -1,6 +1,6 @@
 # Quick start
 
-Download [d3.js](d3js.org). This is the only required dependency.
+Download [d3.js](d3js.org). This is the only required dependency.  
 Add d3-scatterplot.min.js and d3-scatterplot-matrix.min.css from 'dist' folder to your document.
 d3-scatterplot.min.js must be placed after d3.js.
 
