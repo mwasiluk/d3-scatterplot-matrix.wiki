@@ -1,0 +1,1 @@
+The D3ScatterPlotMatrix function takes an optional configuration object as a third parameter.
