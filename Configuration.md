@@ -17,7 +17,7 @@ Configuration object properties:
 * guides - show axis guides, boolean (default: true)
 * tooltip - show tooltip on dot hover, boolean (default: true)
 * ticks - ticks number, (default: computed using cell size)
-* margin - object containing plot margins
+* margin - object containing plot margins:
   * left - default: 30 
   * right - default: 30 
   * top - default: 30 
